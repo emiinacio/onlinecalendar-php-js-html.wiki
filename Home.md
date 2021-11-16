@@ -19,9 +19,7 @@ O calendário tem o intuito de auxiliar e faciliar as marcações onlines, e foi
 </h4>
 <br>
 • No calendário foi adicionado as seguintes funcionalidades:<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Botões para para acessar o mês anterior, mês seguinte e o mês atual no calendário. Ao clicar no próximo mês, o calendário do próximo mês será exibido. 
-<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Se pressionar o botão anterior, o calendário exibirá os meses anteriores e se pressionar mês atual, exibirá o mês atual.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Botões para para acessar o mês anterior, mês seguinte e o mês atual no calendário. Ao clicar no próximo mês, o calendário do próximo mês será exibido. Se pressionar o botão anterior, o calendário exibirá os meses anteriores e se pressionar mês atual, exibirá o mês atual.
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Botões para as caixas de datas: <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Indisponível
