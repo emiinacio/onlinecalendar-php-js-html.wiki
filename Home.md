@@ -25,10 +25,10 @@ O calendário tem o intuito de auxiliar e faciliar as marcações onlines, e foi
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; • Indisponível<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este será apenas um botão de espaço reservado na cor vermelha que será exibido para a data que passou. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; • Livre<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sendo um botão verde que pode ser clicado, quando houver reserva disponivel para a data. Ao clicar no borão o usuário será redirecionado a outra página, 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sendo um botão verde que pode ser clicado, quando houver reserva disponivel para a data. Ao clicar no botão o usuário será redirecionado a outra página, 
 onde poderá inserir seus dados para fazer uma reserva para aquele dia.
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - A seguir da escolha da data, o usuário escolherá o horário, e haverá um formulário que levará o nome do usuário e endereço de e-mail para fazer a reserva. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - A seguir da escolha da data, o usuário escolherá o horário, e haverá um formulário que levará o nome do usuário, endereço de e-mail e contacto para fazer a reserva. 
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  - Assim que o formulário for enviado, o usuário verá uma mensagem de sucesso e, para esse dia, as reservas serão fechadas para os outros usuários e o botão vermelho já reservado será exibido.
 <br>
