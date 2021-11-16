@@ -32,6 +32,6 @@ onde poderá inserir seus dados para fazer uma reserva para aquele dia.
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  - Assim que o formulário for enviado, o usuário verá uma mensagem de sucesso e, para esse dia, as reservas serão fechadas para os outros usuários e o botão vermelho já reservado será exibido.
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Criei intervalos de tempo para que o usuário possa reservar um intervalo de tempo naquele dia. Os timeslots terão duração de 60 minutos, a partir das 9h até às 18h.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Foi criado intervalos de tempo para que o usuário possa reservar um determinado horário naquele dia. Os timeslots terão duração de 60 minutos, a partir das 9h até às 18h.
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Então, adicionei o código jquery e vinculei o manipulador de cliques aos botões verdes do timeslot.
