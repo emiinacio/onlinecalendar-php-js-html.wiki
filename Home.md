@@ -18,12 +18,12 @@ O calendário tem o intuito de auxiliar e faciliar as marcações onlines, e foi
 	🚧 Em construção...  🚧
 </h4>
 <br>
-No calendário foi adicionado as seguintes funcionalidades:
+No calendário foi adicionado as seguintes funcionalidades:<br>
 	- Botões para para acessar o mês anterior, mês seguinte e o mês atual no calendário. Ao clicar no próximo mês, o calendário do próximo mês será exibido. 
 <br>
 	- Se pressionar o botão anterior, o calendário exibirá os meses anteriores e se pressionar mês atual, exibirá o mês atual.
 <br>
-	- Botões para as caixas de datas: 
+	- Botões para as caixas de datas: <br>
 		- Indisponível
 			Este será apenas um botão de espaço reservado na cor vermelha que será exibido para a data que passou.
 		- Livre.
@@ -32,8 +32,8 @@ No calendário foi adicionado as seguintes funcionalidades:
 <br>
 		- A seguir da escolha da data, o usuário escolherá o horário, e haverá um formulário que levará o nome do usuário e endereço de e-mail para fazer a reserva. 
 <br>
-Assim que o formulário for enviado, o usuário verá uma mensagem de sucesso e, para esse dia, as reservas serão fechadas para os outros usuários e o botão vermelho já reservado será exibido.
+* Assim que o formulário for enviado, o usuário verá uma mensagem de sucesso e, para esse dia, as reservas serão fechadas para os outros usuários e o botão vermelho já reservado será exibido.
 <br>
-Criei intervalos de tempo para que o usuário possa reservar um intervalo de tempo naquele dia. Os timeslots terão duração de 60 minutos, a partir das 9h até às 18h.
+* Criei intervalos de tempo para que o usuário possa reservar um intervalo de tempo naquele dia. Os timeslots terão duração de 60 minutos, a partir das 9h até às 18h.
 <br>
-Então, adicionei o código jquery e vinculei o manipulador de cliques aos botões verdes do timeslot.
+* Então, adicionei o código jquery e vinculei o manipulador de cliques aos botões verdes do timeslot.
