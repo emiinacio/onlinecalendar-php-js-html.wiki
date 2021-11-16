@@ -22,11 +22,11 @@ O calendário tem o intuito de auxiliar e faciliar as marcações onlines, e foi
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Botões para para acessar o mês anterior, mês seguinte e o mês atual no calendário. Ao clicar no próximo mês, o calendário do próximo mês será exibido. Se pressionar o botão anterior, o calendário exibirá os meses anteriores e se pressionar mês atual, exibirá o mês atual.
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Botões para as caixas de datas: <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Indisponível
-			Este será apenas um botão de espaço reservado na cor vermelha que será exibido para a data que passou. <br>
-		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Livre.
-			Sendo um botão verde que pode ser clicado, quando houver reserva disponivel para a data. Ao clicar no borão o usuário será redirecionado a outra página, 
-			onde poderá inserir seus dados para fazer uma reserva para aquele dia.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; • Indisponível<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este será apenas um botão de espaço reservado na cor vermelha que será exibido para a data que passou. <br>
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; • Livre<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sendo um botão verde que pode ser clicado, quando houver reserva disponivel para a data. Ao clicar no borão o usuário será redirecionado a outra página, 
+onde poderá inserir seus dados para fazer uma reserva para aquele dia.
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - A seguir da escolha da data, o usuário escolherá o horário, e haverá um formulário que levará o nome do usuário e endereço de e-mail para fazer a reserva. 
 <br>
