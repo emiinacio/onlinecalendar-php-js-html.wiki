@@ -1,4 +1,4 @@
-##_Calendário de resevas_
+## _Calendário de resevas_
 <br>
 O calendário tem o intuito de auxiliar e faciliar as marcações onlines, e foi inicialmente planejado para Salão de beleza.
 
