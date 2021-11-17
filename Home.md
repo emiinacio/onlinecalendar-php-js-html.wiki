@@ -35,3 +35,5 @@ onde poderá inserir seus dados para fazer uma reserva para aquele dia.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Foi criado intervalos de tempo para que o usuário possa reservar um determinado horário naquele dia. Os timeslots terão duração de 60 minutos, a partir das 9h até às 18h.
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Então, adicionei o código jquery e vinculei o manipulador de cliques aos botões verdes do timeslot.
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Também foi criado um calendário semanal para acessar utilize o caminho http://localhost/onlinecalendar/src/views/weekly.php
